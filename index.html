@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ASAD KHAN — Legendary Desi Kitchen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cinzel:wght@400;700;900&family=Noto+Nastaliq+Urdu&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="logo.js"></script>
+</head>
+<body>
+
+
+<!-- SVG DEFS for loader ring gradient -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#8B6914"/>
+      <stop offset="50%"  stop-color="#E8CC7E"/>
+      <stop offset="100%" stop-color="#C9A84C"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-bg"></div>
+  <div class="loader-bg-overlay"></div>
+  <div class="loader-particles" id="loaderParticles"></div>
+  <div class="loader-inner">
+    <div class="loader-logo-ring">
+      <img id="loaderLogoImg" src="" alt="AKR" class="loader-logo-icon" />
+      <svg class="loader-ring-svg" viewBox="0 0 120 120">
+        <circle class="loader-ring-track" cx="60" cy="60" r="54"/>
+        <circle class="loader-ring-progress" cx="60" cy="60" r="54"/>
+      </svg>
+    </div>
+    <div class="loader-logo">WELLCOME TO ASAD KHAN Restaurant AKR</div>
+    <div class="loader-divider"><span></span><span class="loader-diamond">✦</span><span></span></div>
+    <div class="loader-sub">Est. 1985 · Peshawar</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <div class="loader-percent" id="loaderPercent">0%</div>
+  </div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo" onclick="navigateTo('home')" style="cursor:none">
+    <div class="nav-logo-icon-wrap">
+      <img id="navLogoImg" src="" alt="AKR Logo" class="nav-logo-icon" />
+    </div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-main">ASAD KHAN</span>
+      <span class="nav-logo-sub">دی کچن</span>
+    </div>
+  </div>
+  <div class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+    <li><a href="#menu" class="nav-link" data-page="menu">Menu</a></li>
+    <li><a href="#story" class="nav-link" data-page="story">Our Story</a></li>
+    <li><a href="#gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+    <li><a href="#contact" class="nav-link" data-page="contact">Reserve</a></li>
+  </ul>
+</nav>
+
+<!-- =================== PAGE: HOME =================== -->
+<section id="home" class="page active">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg">
+      <div class="hero-slide active" style="background-image:url('https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/277/2023/01/10022927/Eden-Restaurant-1-1.jpg')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1170&auto=format&fit=crop')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+      <div class="hero-orbs">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+      </div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-logo-wrap reveal">
+        <img id="heroLogoImg" src="" alt="Asad Khan Logo" class="hero-logo-img" />
+      </div>
+      <div class="hero-badge reveal">✦ Since 1985, Peshawar ✦</div>
+      <h1 class="hero-title reveal">
+        <span class="line">Where Every</span>
+        <span class="line gold">Bite Tells</span>
+        <span class="line">A Story</span>
+      </h1>
+      <p class="hero-desc reveal">Bilkul asli taste — jaise Ammi ne banaya ho. Genuine Pakistani flavours, cooked slow, served with dil.</p>
+      <div class="hero-actions reveal">
+        <button class="btn-primary" onclick="navigateTo('menu')">Explore Menu</button>
+        <button class="btn-ghost" onclick="navigateTo('contact')">Book A Table</button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-plates">
+      <div class="plate plate1">
+        <div class="plate-inner">
+          <div class="plate-emoji">🍛</div>
+          <div class="plate-label">Chicken Karahi</div>
+        </div>
+      </div>
+      <div class="plate plate2">
+        <div class="plate-inner">
+          <div class="plate-emoji">🥩</div>
+          <div class="plate-label">Sajji Whole</div>
+        </div>
+      </div>
+      <div class="plate plate3">
+        <div class="plate-inner">
+          <div class="plate-emoji">🫓</div>
+          <div class="plate-label">Tandoori Naan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Karahi ✦</span><span>Sajji ✦</span><span>Biryani ✦</span><span>Chapli Kabab ✦</span><span>Haleem ✦</span><span>Nihari ✦</span><span>Paya ✦</span><span>Lassi ✦</span>
+      <span>Karahi ✦</span><span>Sajji ✦</span><span>Biryani ✦</span><span>Chapli Kabab ✦</span><span>Haleem ✦</span><span>Nihari ✦</span><span>Paya ✦</span><span>Lassi ✦</span>
+    </div>
+  </div>
+
+  <!-- CHEF SECTION -->
+  <div class="chef-section">
+    <div class="chef-bg" style="background-image:url('https://static.vecteezy.com/system/resources/previews/033/692/644/large_2x/chef-preparing-food-in-the-kitchen-at-the-restaurant-professional-chef-cooking-gourmet-chef-cooking-in-a-commercial-kitchen-ai-generated-free-photo.jpg')"></div>
+    <div class="chef-overlay"></div>
+    <div class="chef-content reveal">
+      <div class="chef-tag">✦ Hamare Ustaad ✦</div>
+      <h2 class="chef-title">Crafted by <span class="gold">Masters</span></h2>
+      <p class="chef-desc">20+ saal ka tajurba, taze masalay, aur dil ki mehnat — yahi hai hamare khaane ka secret. Hamare chefs sirf pakate nahi, yeh ek art perform karte hain.</p>
+      <button class="btn-ghost" onclick="navigateTo('story')">Hamare Baare Mein</button>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num" data-target="38">0</div>
+        <div class="stat-label">Years of Legacy</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-target="120">0</div>
+        <div class="stat-label">Dishes on Menu</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-target="5000">0</div>
+        <div class="stat-label">Happy Guests Daily</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-target="4">0</div>
+        <div class="stat-label">Locations</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURE DISHES -->
+  <div class="features-section">
+    <div class="section-header reveal">
+      <span class="section-tag">✦ Must Try ✦</span>
+      <h2>Khaas Dishes</h2>
+      <p>Jo ek baar kha le, woh dobara zaroor aata hai</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal" style="--delay:0s">
+        <div class="fc-img fc-photo" id="fc-karahi" style="background-image: url('https://swaadirestaurant.com/wp-content/uploads/2023/10/SFS_Chicken_Karahi_001_zpcxz2-1536x1536.jpg')"></div>
+        <div class="fc-body">
+          <h3>Peshawari Karahi</h3>
+          <p>Asli desi ghee mein bani — woh aroma jo ghar yaad dilaye. This is not just food, yeh ek feeling hai.</p>
+          <span class="fc-price">Rs. 1,200</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay:0.1s">
+        <div class="fc-img fc-photo" id="fc-sajji"></div>
+        <div class="fc-body">
+          <h3>Whole Sajji</h3>
+          <p>Poori raat marinate ki hui — slow roasted until dum nik jaye. Hamare baap ne yeh seekha, hum ne aage badhaya.</p>
+          <span class="fc-price">Rs. 3,500</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay:0.2s">
+        <div class="fc-img fc-photo" id="fc-haleem"></div>
+        <div class="fc-body">
+          <h3>Sunday Haleem</h3>
+          <p>Only on weekends — 12 ghante ki mehnat ka nateeja. Jab yeh khatam ho jaaye, toh agle Sunday ka intezar karo.</p>
+          <span class="fc-price">Rs. 800</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUOTE -->
+  <div class="quote-section reveal">
+    <div class="quote-inner">
+      <div class="quote-mark">"</div>
+      <blockquote>Khaana sirf pet bharne ke liye nahi hota — yeh rishtey jodta hai, yaadein banata hai, aur dil ko sukoon deta hai.</blockquote>
+      <cite>— Asad Khan, Founder</cite>
+    </div>
+  </div>
+
+</section>
+
+<!-- =================== PAGE: MENU =================== -->
+<section id="menu" class="page">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://as2.ftcdn.net/v2/jpg/04/82/43/47/1000_F_482434763_9KvmVBCAbi7YsugSZxFI6rCR7yUszERb.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-logo-wrap">
+      <img class="page-logo-img allPageLogo" src="" alt="AKR"/>
+    </div>
+    <h1 class="reveal">Our <span class="gold">Menu</span></h1>
+    <p class="reveal">Har dish mein generations ka pyaar aur masalo ki khusboo</p>
+  </div>
+
+  <!-- FULL MENU POSTER SECTION -->
+  <div class="menu-poster-wrap reveal">
+    <div class="menu-poster-label">✦ Hamara Poora Menu ✦</div>
+    <div class="menu-poster-frame">
+      <img id="menuPosterImg" src="" alt="ASAD KHAN Restaurant Full Menu" class="menu-poster-img" />
+      <div class="menu-poster-shine"></div>
+    </div>
+    <p class="menu-poster-sub">Yeh hai hamara asli menu — dekho, chunno, aur aao!</p>
+  </div>
+
+  <div class="menu-section">
+    <!-- FILTER TABS -->
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" data-cat="all">
+        <span class="tab-bg" id="tabBgAll"></span>
+        <span class="tab-text">Sab Kuch</span>
+      </button>
+      <button class="tab-btn" data-cat="karahi">
+        <span class="tab-bg" id="tabBgKarahi"></span>
+        <span class="tab-text">Karahi</span>
+      </button>
+      <button class="tab-btn" data-cat="bbq">
+        <span class="tab-bg" id="tabBgBbq"></span>
+        <span class="tab-text">BBQ & Grill</span>
+      </button>
+      <button class="tab-btn" data-cat="biryani">
+        <span class="tab-text">Biryani</span>
+      </button>
+      <button class="tab-btn" data-cat="drinks">
+        <span class="tab-text">Drinks</span>
+      </button>
+      <button class="tab-btn" data-cat="dessert">
+        <span class="tab-text">Meetha</span>
+      </button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Items injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== PAGE: STORY =================== -->
+<section id="story" class="page">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://img.freepik.com/fotos-premium/mesa-vacia-madera-oscura-frente-al-fondo-abstracto-borroso-restaurante-puede-usar-exhibir-o-montar-sus-productos-mock-up-espacio_1715-4498.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-logo-wrap">
+      <img class="page-logo-img allPageLogo" src="" alt="AKR"/>
+    </div>
+    <h1 class="reveal">Our <span class="gold">Story</span></h1>
+    <p class="reveal">1985 se aaj tak — ek safar jo kabhi nahi ruka</p>
+  </div>
+
+  <div class="story-section">
+    <div class="timeline">
+      <div class="tl-item reveal" style="--delay:0s">
+        <div class="tl-year">1985</div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <h3>Ek Choti Dukaan</h3>
+          <p>Asad Khan Sahib ne Peshawar ke Qissa Khwani Bazaar mein ek chhoti si dukaan kholee. Sirf teen tables, ek tandoor, aur buhat saari umeed. Logon ne pehle din hi keh diya — "Yaar, yeh toh kuch alag cheez hai."</p>
+        </div>
+      </div>
+      <div class="tl-item reveal" style="--delay:0.1s">
+        <div class="tl-year">1995</div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <h3>Pehla Expansion</h3>
+          <p>Dukaan se restaurant ban gaye. 50 tables, naya kitchen, aur Sajji ka naya recipe jis ne poore Peshawar ko diwana kar diya. Ammi ki secret spice blend — jo aaj bhi sirf family ko pata hai.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal" style="--delay:0.2s">
+        <div class="tl-year">2005</div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <h3>Doosra Shehar</h3>
+          <p>Lahore mein pehli branch. Log kehte the "Peshawar wali baat Lahore mein nahi aayegi" — lekin aaye aur unhe jhoot sabit kar diya. First week mein hi 1000+ customers. Shukar Alhamdulillah.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal" style="--delay:0.3s">
+        <div class="tl-year">2015</div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <h3>Award Season</h3>
+          <p>Pakistan's Best Restaurant Award — Teen saal lagataar. Yeh award sirf hamara nahi, yeh un sab ka hai jo hamare saath khate pite bade hue. Customers hi hamare asli judges hain.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal" style="--delay:0.4s">
+        <div class="tl-year">2024</div>
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <h3>Aaj Ka Din</h3>
+          <p>4 cities, 120+ dishes, 5000+ daily guests — lekin dil wahi hai. Asad Khan ke bete ab yeh legacy aage le ja rahe hain. Recipe badli nahi, passion badla nahi, sirf table ki ginti badhi hai.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="values-section">
+      <div class="section-header reveal">
+        <span class="section-tag">✦ Hamare Usool ✦</span>
+        <h2>Kyun Hum Alag Hain</h2>
+      </div>
+      <div class="values-grid">
+        <div class="val-card reveal">
+          <div class="val-icon">🔥</div>
+          <h3>Asli Masalay</h3>
+          <p>Koi packet nahi, koi shortcut nahi. Hum apne masalay khud peestate hain. Isi liye khusboo itni alag aati hai.</p>
+        </div>
+        <div class="val-card reveal">
+          <div class="val-icon">💧</div>
+          <h3>Fresh Har Roz</h3>
+          <p>Raat ka bacha hua khaana — kabhi nahi. Subah fresh start, sham tak sab khatam. Yahi hamara rule hai.</p>
+        </div>
+        <div class="val-card reveal">
+          <div class="val-icon">❤️</div>
+          <h3>Mohabbat se Pakana</h3>
+          <p>Hamare chefs sirf cook nahi, woh craftsmen hain. Har dish mein 20-30 saal ka tajurba hai. Yeh taste seenia ja sakta hai, sikhaya nahi.</p>
+        </div>
+        <div class="val-card reveal">
+          <div class="val-icon">🤝</div>
+          <h3>Family First</h3>
+          <p>Aap customer nahi, mehman hain. Fark pata lagta hai — waiter se le kar bill tak, hum aapko ghar jaisi feeling dete hain.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PAGE: GALLERY =================== -->
+<section id="gallery" class="page">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://plus.unsplash.com/premium_photo-1661433201283-fcb240e88ad4?q=80&w=1170&auto=format&fit=crop')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-logo-wrap">
+      <img class="page-logo-img allPageLogo" src="" alt="AKR"/>
+    </div>
+    <h1 class="reveal">Our <span class="gold">Gallery</span></h1>
+    <p class="reveal">Aankhon se khaao — pehle dekho, phir aao</p>
+  </div>
+  <div class="gallery-section">
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lb-close" onclick="closeLightbox()">✕</div>
+    <div class="lb-content" id="lbContent"></div>
+  </div>
+</section>
+
+<!-- =================== PAGE: CONTACT =================== -->
+<section id="contact" class="page">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2019/05/15/de44fc70d70e4996b6014d9e2e8cb1d7_shutterstock_1011895627.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-logo-wrap">
+      <img class="page-logo-img allPageLogo" src="" alt="AKR"/>
+    </div>
+    <h1 class="reveal">Reserve <span class="gold">A Table</span></h1>
+    <p class="reveal">Aane se pehle bata dein — hum tayaar rahenge aapke liye</p>
+  </div>
+  <div class="contact-section">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h2>Milne Aayein</h2>
+        <p>Koi bhi waqt, hum khule hain. Sirf call karein ya form bhar dein — baaki hum sambhaal lete hain.</p>
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Peshawar HQ</strong>
+              <span>Qissa Khwani Bazaar, Peshawar KPK</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Call Karein</strong>
+              <a href="tel:+923152575566" class="info-link">+92 315 2575566</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div>
+              <strong>Timing</strong>
+              <span>Har Roz — 10:00 AM se 11:00 PM tak</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:asadkpeshawar4@gmail.com" class="info-link">asadkpeshawar4@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📱</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/923152575566" target="_blank" class="info-link">+92 315 2575566</a>
+            </div>
+          </div>
+        </div>
+        <div class="branches">
+          <h3>Hamare Branches</h3>
+          <div class="branch-list">
+            <div class="branch-item">🏙️ Peshawar — Qissa Khwani</div>
+            <div class="branch-item">🏙️ Lahore — MM Alam Road</div>
+            <div class="branch-item">🏙️ Islamabad — F-7 Markaz</div>
+            <div class="branch-item">🏙️ Karachi — Zamzama</div>
+          </div>
+        </div>
+        <!-- SOCIAL IN CONTACT -->
+        <div class="contact-social">
+          <h3>Hum Se Juren</h3>
+          <div class="contact-social-grid">
+            <a href="https://www.facebook.com/share/1WwQaecgWt/" target="_blank" class="cs-btn cs-fb">
+              <span class="cs-icon">📘</span><span>Facebook</span>
+            </a>
+            <a href="https://www.instagram.com/asad._.kan?igsh=bmtyazE2ZmU4czZw" target="_blank" class="cs-btn cs-ig">
+              <span class="cs-icon">📸</span><span>Instagram</span>
+            </a>
+            <a href="https://www.tiktok.com/@asad._.kkan?_r=1&_t=ZS-96ROxeGdJsi" target="_blank" class="cs-btn cs-tt">
+              <span class="cs-icon">🎵</span><span>TikTok</span>
+            </a>
+            <a href="https://www.youtube.com/@Animalsantheirinformation" target="_blank" class="cs-btn cs-yt">
+              <span class="cs-icon">▶️</span><span>YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="reserveForm" onsubmit="submitForm(event)">
+          <h2>Table Reserve Karein</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Aapka Naam</label>
+              <input type="text" placeholder="Jaise: Ali Khan" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+92 300 0000000" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Kab Aayenge</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Kitne Mehman</label>
+              <select required>
+                <option value="">Select</option>
+                <option>1-2 Log</option>
+                <option>3-5 Log</option>
+                <option>6-10 Log</option>
+                <option>10+ Log (Event)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Koi Khaas Request?</label>
+            <textarea placeholder="Birthday celebration? Anniversary? Ya koi allergy? Bata dein hum..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Table Book Karo ✦</button>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✅</div>
+            <p>Shukriya! Aapki booking confirm ho gayi. Hum jald contact karenge.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">ASAD KHAN</div>
+      <div class="footer-urdu">دی لیجنڈری دیسی کچن</div>
+      <p>1985 se aapki khidmat mein — aur yeh safar jaari rahega.</p>
+      <div class="footer-contact-quick">
+        <a href="tel:+923152575566" class="fq-item">📞 +92 315 2575566</a>
+        <a href="mailto:asadkpeshawar4@gmail.com" class="fq-item">✉️ asadkpeshawar4@gmail.com</a>
+        <div class="fq-item">⏰ 10:00 AM — 11:00 PM · Har Roz</div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home" onclick="navigateTo('home')">Home</a></li>
+        <li><a href="#menu" onclick="navigateTo('menu')">Menu</a></li>
+        <li><a href="#story" onclick="navigateTo('story')">Our Story</a></li>
+        <li><a href="#gallery" onclick="navigateTo('gallery')">Gallery</a></li>
+        <li><a href="#contact" onclick="navigateTo('contact')">Reserve</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4>Follow Karein</h4>
+      <div class="social-links">
+        <a href="https://www.facebook.com/share/1WwQaecgWt/" target="_blank" class="social-btn social-fb">
+          <span class="sb-icon">📘</span><span class="sb-text">Facebook</span>
+          <span class="sb-arrow">→</span>
+        </a>
+        <a href="https://www.instagram.com/asad._.kan?igsh=bmtyazE2ZmU4czZw" target="_blank" class="social-btn social-ig">
+          <span class="sb-icon">📸</span><span class="sb-text">Instagram</span>
+          <span class="sb-arrow">→</span>
+        </a>
+        <a href="https://www.tiktok.com/@asad._.kkan?_r=1&_t=ZS-96ROxeGdJsi" target="_blank" class="social-btn social-tt">
+          <span class="sb-icon">🎵</span><span class="sb-text">TikTok</span>
+          <span class="sb-arrow">→</span>
+        </a>
+        <a href="https://www.youtube.com/@Animalsantheirinformation" target="_blank" class="social-btn social-yt">
+          <span class="sb-icon">▶️</span><span class="sb-text">YouTube</span>
+          <span class="sb-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p>© 2024 ASAD KHAN Restaurant · All Rights Reserved · Made with ❤️ in Peshawar, Pakistan</p>
+      <div class="footer-bottom-links">
+        <a href="tel:+923152575566">📞 +92 315 2575566</a>
+        <span>·</span>
+        <a href="mailto:asadkpeshawar4@gmail.com">✉️ asadkpeshawar4@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/923152575566" target="_blank" class="whatsapp-float" title="WhatsApp pe message karein">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
